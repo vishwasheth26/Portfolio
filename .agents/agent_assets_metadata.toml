@@ -1,0 +1,26 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "eDV6SzpBCCnN7oXcp-3og"
+uri = "file://artifacts/portfolio/src/assets/hero-bg.png"
+type = "image"
+title = "Abstract matte black and walnut desk"
+
+[[generated]]
+id = "JQliyslTloFr6tBYbVzQ3"
+uri = "file://artifacts/portfolio/src/assets/project-1.png"
+type = "image"
+title = "Real-time collaboration app UI abstract"
+
+[[generated]]
+id = "B-bpTcjWXhVpJpEkbnwVT"
+uri = "file://artifacts/portfolio/src/assets/project-2.png"
+type = "image"
+title = "AI analytics dashboard abstract"
+
+[[generated]]
+id = "y1Q93aL0IBlRxzdJ7zOuR"
+uri = "file://artifacts/portfolio/src/assets/project-3.png"
+type = "image"
+title = "Modern e-commerce architecture abstract"
